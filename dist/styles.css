@@ -1,0 +1,82 @@
+/* Variáveis */
+/* Reset simples */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Layout */
+body {
+  background: #f9fafc;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+/* Header */
+header {
+  background: #3498db;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+header h1 {
+  font-size: 2rem;
+}
+/* Main */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+/* Card */
+.card {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+.card h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+.card p {
+  margin: 15px 0;
+  font-size: 1.1rem;
+}
+.card #resultado {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #3498db;
+}
+/* Botão */
+button {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+button:hover {
+  background: #217dbb;
+}
+button:active {
+  transform: scale(0.97);
+}
+/* Footer */
+footer {
+  text-align: center;
+  background: #2c3e50;
+  color: #fff;
+  padding: 12px;
+  font-size: 0.9rem;
+}
